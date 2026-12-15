@@ -149,6 +149,7 @@ Profiles install steering/context files:
 | `dotnet-grpc` | Protobuf compatibility, deadlines, cancellation, retry safety, channels, streams, transport, and interop |
 | `kotlin-jvm` | Strict Kotlin/JVM and Gradle toolchain, dependency, API, coroutine, boundary, security, performance, and verification steering |
 | `rust` | Strict Rust toolchain, ownership, API, unsafe, dependency, concurrency, performance, and verification steering |
+| `swift-macos` | Strict Swift 6 concurrency, package layering, SwiftUI structure, keyboard, accessibility, testing, dependency, and UI-process steering for macOS apps |
 | `shell-scripting` | Strict POSIX-first interfaces, quoting, failure handling, cleanup, security, portability, and verification steering |
 | `payload` | Payload CMS Cursor rules |
 | `frontend-design` | Frontend UI quality, accessibility, responsive, and interaction-state steering |

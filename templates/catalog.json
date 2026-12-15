@@ -103,6 +103,13 @@
       "signals": ["Cargo.toml", "*.rs"]
     },
     {
+      "id": "swift-macos",
+      "label": "Swift and SwiftUI on macOS",
+      "type": "language-platform",
+      "description": "Strict Swift 6 concurrency, package layering, SwiftUI structure, keyboard and destructive-action, accessibility, testing, dependency, and UI-process guidance for macOS apps.",
+      "signals": ["explicit selection"]
+    },
+    {
       "id": "shell-scripting",
       "label": "Shell and Scripting",
       "type": "tooling",

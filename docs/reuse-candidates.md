@@ -216,6 +216,21 @@ Promoted now:
 Other Reef language, data, API, and architecture documents were not imported. Any future template
 should start with a fresh domain-neutral review rather than copying those project policies.
 
+## Swift And macOS Review (2026-12-14)
+
+Two of the owner's macOS projects each carried their own Swift rules. The owner approved distilling
+the project-neutral part into one shared profile:
+
+- `templates/steering/swift-macos-steering.md` and the explicit `swift-macos` profile (not
+  auto-detected, because `Package.swift` also appears in server and cross-platform packages).
+
+Promoted: SwiftUI-free core layering, Swift 6 strict concurrency with documented escape hatches, the
+model/presentation/view split, keyboard and destructive-action rules, plain-words errors,
+accessibility, injected-clock and fake-based testing, dependency policy, a pre-UI-change checklist,
+and an owner-approved-design UI process. Project names, paths, issue numbers, and project-specific
+rules (version-control oracle, daemon, updater, launchd, signing, security boundaries) were not
+promoted. The source documents are private; see `docs/inventory.md`.
+
 ## Strict Language Steering Review
 
 The 2026-07-31 primary-source review is documented in
