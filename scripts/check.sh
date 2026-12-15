@@ -144,9 +144,16 @@ if grep -Eiq 'reef|order book|matching engine|trading|market data|settlement' \
   exit 1
 fi
 
+if grep -Eiq 'tadpole|sparkle|launchd|shrimpworks|dills122|/Users/' \
+  templates/steering/swift-macos-steering.md; then
+  echo "Swift/macOS reusable guidance contains source-project terminology" >&2
+  exit 1
+fi
+
 if grep -Eiq 'wap|waves|wml|wsp|wtp|lowband|forage|capsule|liars.?dice' \
   templates/steering/javascript-typescript-steering.md \
   templates/steering/rust-steering.md \
+  templates/steering/swift-macos-steering.md \
   templates/steering/shell-scripting-steering.md; then
   echo "Reusable language guidance contains source-project terminology" >&2
   exit 1
@@ -173,6 +180,7 @@ for language_template in \
   templates/steering/dotnet-grpc-steering.md \
   templates/steering/kotlin-jvm-steering.md \
   templates/steering/rust-steering.md \
+  templates/steering/swift-macos-steering.md \
   templates/steering/shell-scripting-steering.md; do
   grep -q '^## Scope And Enforcement$' "$language_template"
   grep -q '^## Testing And Quality Gates$' "$language_template"
@@ -201,6 +209,7 @@ tmp_dir=$(mktemp -d "${TMPDIR:-/tmp}/ai-central-check.XXXXXX")
 ./scripts/scaffold-ai-context.sh "$tmp_dir" --profile kotlin-jvm >/dev/null
 ./scripts/scaffold-ai-context.sh "$tmp_dir" --profile kotlin-jvm >/dev/null
 ./scripts/scaffold-ai-context.sh "$tmp_dir" --profile rust >/dev/null
+./scripts/scaffold-ai-context.sh "$tmp_dir" --profile swift-macos >/dev/null
 ./scripts/scaffold-ai-context.sh "$tmp_dir" --profile shell-scripting >/dev/null
 ./scripts/scaffold-ai-context.sh "$tmp_dir" --profile payload >/dev/null
 ./scripts/scaffold-ai-context.sh "$tmp_dir" --profile infrastructure-opentofu >/dev/null
@@ -240,6 +249,7 @@ test -f "$tmp_dir/.codex/steering/dotnet-opentelemetry-steering.md"
 test -f "$tmp_dir/.codex/steering/dotnet-grpc-steering.md"
 test -f "$tmp_dir/.codex/steering/kotlin-jvm-steering.md"
 test -f "$tmp_dir/.codex/steering/rust-steering.md"
+test -f "$tmp_dir/.codex/steering/swift-macos-steering.md"
 test -f "$tmp_dir/.codex/steering/shell-scripting-steering.md"
 test -f "$tmp_dir/.cursor/rules/payload-overview.md"
 test -f "$tmp_dir/.codex/steering/infrastructure-opentofu-steering.md"

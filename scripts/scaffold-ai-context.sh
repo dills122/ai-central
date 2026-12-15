@@ -49,7 +49,7 @@ old_ifs=$IFS
 IFS=,
 for selected_profile in $profile; do
   case "$selected_profile" in
-    base|javascript-typescript|angular|dotnet-csharp|dotnet-clean-architecture|dotnet-aspnetcore|dotnet-efcore|dotnet-orleans|dotnet-aspire|dotnet-opentelemetry|dotnet-grpc|kotlin-jvm|rust|shell-scripting|payload|frontend-design|infrastructure-opentofu) ;;
+    base|javascript-typescript|angular|dotnet-csharp|dotnet-clean-architecture|dotnet-aspnetcore|dotnet-efcore|dotnet-orleans|dotnet-aspire|dotnet-opentelemetry|dotnet-grpc|kotlin-jvm|rust|swift-macos|shell-scripting|payload|frontend-design|infrastructure-opentofu) ;;
     *)
       echo "Unknown profile: $selected_profile" >&2
       usage
@@ -151,6 +151,10 @@ fi
 
 if profile_selected rust; then
   install_reusable_if_missing "$repo_root/templates/steering/rust-steering.md" "$target_dir/.codex/steering/rust-steering.md"
+fi
+
+if profile_selected swift-macos; then
+  install_reusable_if_missing "$repo_root/templates/steering/swift-macos-steering.md" "$target_dir/.codex/steering/swift-macos-steering.md"
 fi
 
 if profile_selected shell-scripting; then

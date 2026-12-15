@@ -11,6 +11,7 @@ Examples:
 - `templates/steering/angular-steering.md`
 - `templates/steering/kotlin-jvm-steering.md`
 - `templates/steering/rust-steering.md`
+- `templates/steering/swift-macos-steering.md`
 - `templates/steering/shell-scripting-steering.md`
 - `templates/steering/javascript-typescript-steering.md`
 - `templates/steering/dotnet-csharp-steering.md`

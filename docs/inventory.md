@@ -161,6 +161,23 @@ The review promoted normalized Rust and shell/scripting steering profiles and ex
 collector's recognized AI locations. Source commits, dirty-worktree handling, exclusions, and
 future candidates are documented in `docs/repository-ai-context-audit-2026-07-31.md`.
 
+### Swift/macOS Steering — 2026-12-14
+
+`templates/steering/swift-macos-steering.md` and the explicit `swift-macos` profile were distilled
+by the owner's approval from the Swift/macOS standards, core tenets, and review checklist that two
+of the owner's local macOS projects each maintained. The source documents are private and are not
+retained under `collected/`.
+
+Promoted: package layering with a SwiftUI-free core, Swift 6 strict concurrency and documented
+escape hatches, the SwiftUI model/presentation/view split, body purity, stable identity, keyboard
+and destructive-action rules, plain-words errors, accessibility, testing with injected clocks and
+fakes, dependency policy, style, generally applicable pitfalls, a pre-UI-change checklist, and a UI
+process (stock controls until the owner approves a design, design note first, owner click-check per
+stage, "[unverified] on a real Mac").
+
+Not promoted: project names, paths, issue and PR numbers, version-control oracle, daemon, updater,
+launchd, signing, and security-boundary rules, and other project-specific decisions.
+
 ### Strict Language Steering Research — 2026-07-31
 
 A separate primary-source review strengthened every currently bundled language steering template:

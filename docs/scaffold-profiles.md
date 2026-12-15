@@ -130,6 +130,16 @@ Includes everything from `base`, plus:
 Use for Rust crates and workspaces. Guided setup selects this profile and the existing `rust` skill
 bundle when it detects `Cargo.toml`.
 
+## Swift And macOS
+
+Includes everything from `base`, plus:
+
+- `.codex/steering/swift-macos-steering.md`
+
+Use explicitly for Swift/SwiftUI apps that target macOS. It is not auto-detected, because
+`Package.swift` also appears in server and cross-platform packages. Replace the Swift root, app name,
+and verification command placeholders before treating the installed file as project policy.
+
 ## Shell And Scripting
 
 Includes everything from `base`, plus:

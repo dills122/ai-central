@@ -118,6 +118,7 @@ Profiles complement skills by installing durable repository guidance.
 | `dotnet-grpc` | Protobuf compatibility, gRPC deadlines, retry safety, channels, streams, transport, and interop |
 | `kotlin-jvm` | Kotlin, Gradle, JVM toolchains, coroutines, APIs, compatibility, and testing |
 | `rust` | Rust toolchains, ownership, APIs, unsafe code, dependencies, concurrency, and verification |
+| `swift-macos` | Swift 6 concurrency, SwiftUI model/presentation/view split, keyboard and accessibility rules, testing, and UI process for macOS apps |
 | `shell-scripting` | POSIX-first scripting, quoting, cleanup, portability, and safety boundaries |
 | `frontend-design` | UI quality, accessibility, responsiveness, content hierarchy, and interaction states |
 | `payload` | Payload CMS Cursor rules and implementation guidance |
